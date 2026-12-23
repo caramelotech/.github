@@ -1,0 +1,19 @@
+# Ferramentas de IA instaladas localmente
+/.agents/
+/.claude/
+/skills-lock.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.idea/
+.vscode/
+*.sw?
+
+# Segredos
+.env
+.env.*
+!.env.example
