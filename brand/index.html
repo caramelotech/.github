@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="familia.css">
 <script>
   try { const t = localStorage.getItem("ct-tema"); if (t) document.documentElement.dataset.tema = t; } catch {}
 </script>
@@ -129,10 +130,13 @@ pre { background: var(--ct-grafite-claro); color: var(--ct-nata); border-radius:
 pre code { font: inherit; }
 
 /* Família */
-.projeto { border-radius: var(--ct-raio-g); padding: var(--ct-e6); background: var(--ct-superficie); }
-.projeto b { display: block; font-size: 1.0625rem; }
-.projeto .tom { height: 64px; border-radius: var(--ct-raio-m); margin-bottom: var(--ct-e4); display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; font: 400 0.8125rem var(--ct-fonte-mono); }
-.projeto .tom span { display: grid; place-items: center; }
+.projeto .tom { display: grid; grid-template-columns: 1fr 1fr; border-radius: var(--ct-raio-g); overflow: hidden; border: 1px solid var(--ct-linha); }
+.projeto .tom > div { background: var(--ct-fundo); color: var(--ct-texto); padding: var(--ct-e4); }
+.projeto .cartao { border: 1px solid var(--ct-linha); padding: var(--ct-e4); margin-bottom: var(--ct-e3); }
+.projeto .cartao b { display: block; margin-bottom: var(--ct-e2); }
+.projeto .etiqueta { background: var(--ct-destaque-suave); color: var(--ct-link); border-color: transparent; }
+.projeto .botao { cursor: default; padding: var(--ct-e1) var(--ct-e3); font-size: var(--ct-texto-p); line-height: 1.3; }
+.projeto .botao:hover { background: var(--ct-acao); }
 
 /* Aplicações */
 .navegador { border-radius: var(--ct-raio-g); overflow: hidden; background: var(--ct-nata); color: var(--ct-cafe); box-shadow: 0 0 0 1px #DECFB8; min-height: 100%; }
@@ -209,7 +213,7 @@ pre code { font: inherit; }
   <div>
     <h1>Manual de marca da Caramelo Tech</h1>
     <p>O que usar, onde usar e como manter a cara da comunidade em cada projeto.</p>
-    <p class="versao">v0.4, dezembro de 2026</p>
+    <p class="versao">v0.5, dezembro de 2026</p>
   </div>
   <img src="mascote/caramelo-contorno.svg" alt="Mascote: cachorro caramelo de headphone, com uma pata desenhada no fone">
 </section>
@@ -271,6 +275,7 @@ pre code { font: inherit; }
 <section id="cores">
   <h2>Cores</h2>
   <p>O caramelo chama para a ação, o mar apoia, e café e nata cuidam da leitura. No tema escuro, o fundo é grafite: quase neutro, para o caramelo e o mar claro serem as únicas cores da tela. Clique em uma cor para copiar o código.</p>
+  <p>Esta paleta vale para a Caramelo Tech, o site e os labs. Os projetos têm base neutra e destaque próprios, na seção <a href="#familia">Família de projetos</a>.</p>
   <div class="cores">
     <button class="cor principal" data-cor="#F2A71B" style="background:#F2A71B;color:#2B1A10"><strong>Caramelo</strong><code>#F2A71B</code><code>242, 167, 27</code></button>
     <button class="cor principal" data-cor="#0F5C6E" style="background:#0F5C6E;color:#FBF6EC"><strong>Mar</strong><code>#0F5C6E</code><code>15, 92, 110</code></button>
@@ -425,13 +430,13 @@ pre code { font: inherit; }
   <p>Estas são as peças básicas, prontas para os dois temas. Todas usam os tokens de <a href="tokens.css">tokens.css</a>.</p>
   <h3>Botões</h3>
   <div class="linha"><button class="botao principal" type="button">Quero contribuir</button><button class="botao secundario" type="button">Ver os labs</button><button class="botao discreto" type="button">Ler o guia</button></div>
-  <p>Use um botão caramelo por tela, na ação mais importante. A altura mínima é 44 px, para tocar bem no celular.</p>
+  <p>Use um botão caramelo por tela, na ação mais importante. Nos projetos, ele usa a cor de destaque. A altura mínima é 44 px, para tocar bem no celular.</p>
   <h3>Cartões e etiquetas</h3>
   <div class="grade">
     <div class="cartao"><h3>Migles</h3><p class="suave">Organize eventos com confirmação de presença e lista de espera.</p><span class="etiqueta">nestjs</span> <span class="etiqueta">prisma</span></div>
     <div class="cartao"><h3>Snake Battle</h3><p class="suave">Duas cobrinhas, um mapa fechado e partida em tempo real.</p><span class="etiqueta">phaser</span> <span class="etiqueta">socket.io</span></div>
   </div>
-  <p>O cartão se separa do fundo pela cor, sem borda e sem sombra. Use quando o conteúdo for um item, não para cada parágrafo.</p>
+  <p>O cartão se separa do fundo pela cor, sem borda e sem sombra. Nos projetos, ele leva uma borda de 1 px. Use quando o conteúdo for um item, não para cada parágrafo.</p>
   <h3>Campos</h3>
   <div class="grade">
     <div class="campo"><label for="c1">Usuário do GitHub</label><input id="c1" autocomplete="off" value="caramelotech"></div>
@@ -442,44 +447,62 @@ pre code { font: inherit; }
   <p>Os espaços são múltiplos de 4 px: 4, 8, 12, 16, 24, 32, 48, 64 e 96. Itens do mesmo grupo ficam de 8 a 16 px um do outro. Entre seções, use 64 px ou mais.</p>
   <p>Os cantos têm três medidas: 4 px em etiquetas, 8 px em botões e campos, 12 px em cartões.</p>
   <h3>Foco e movimento</h3>
-  <p>Todo elemento clicável mostra um contorno de 3 px na cor de destaque quando recebe foco pelo teclado. Transições duram até 200 ms e somem para quem pede menos movimento no sistema.</p>
+  <p>Todo elemento clicável mostra um contorno de 3 px na cor de destaque (nos projetos, <code>--ct-link</code>) quando recebe foco pelo teclado. Transições duram até 200 ms e somem para quem pede menos movimento no sistema.</p>
 </section>
 
 <section id="familia">
   <h2>Família de projetos</h2>
-  <p>Cada projeto é parente da Caramelo Tech, não uma cópia. Neutros, fontes, espaços e componentes são os mesmos. Mudam a cor de destaque e o símbolo.</p>
+  <p>Cada projeto é parente da Caramelo Tech, não uma cópia. Nata, creme e café são da Caramelo, do site e dos labs. Os projetos usam uma base neutra em comum, e o parentesco aparece no destaque, que sai da paleta da Caramelo.</p>
   <div class="rolagem"><table>
     <thead><tr><th>Igual em todos</th><th>Próprio de cada projeto</th></tr></thead>
     <tbody>
-      <tr><td>Café, nata, grafite e o botão caramelo</td><td>Uma cor de destaque</td></tr>
+      <tr><td>Base neutra: offwhite no claro, carvão no escuro</td><td>Uma cor de destaque, usada também no botão principal</td></tr>
       <tr><td>IBM Plex Sans e Mono</td><td>Um símbolo simples, que funcione em uma cor</td></tr>
       <tr><td>Componentes, espaços e cantos</td><td>Nome e tom das ilustrações</td></tr>
       <tr><td>Assinatura "um projeto Caramelo Tech" no rodapé e no README</td><td>Símbolo do projeto no fone do mascote, só em ilustrações</td></tr>
     </tbody>
   </table></div>
-  <h3>Cores de destaque</h3>
-  <p>Escolha uma destas, já testadas nos dois temas. O mar é reservado para a Caramelo Tech, o site e os labs.</p>
-  <div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))">
-    <div class="projeto"><div class="tom"><span style="background:#2F4699;color:#FBF6EC">#2F4699</span><span style="background:#A9B8F2;color:#171411">#A9B8F2</span></div><b>Anil</b><span class="suave">Infraestrutura e ferramentas</span></div>
-    <div class="projeto"><div class="tom"><span style="background:#6B3A78;color:#FBF6EC">#6B3A78</span><span style="background:#D9AEE5;color:#171411">#D9AEE5</span></div><b>Ameixa</b><span class="suave">Jogos e experimentos</span></div>
-    <div class="projeto"><div class="tom"><span style="background:#A84300;color:#FBF6EC">#A84300</span><span style="background:#FFB085;color:#171411">#FFB085</span></div><b>Telha</b><span class="suave">Ensino e conteúdo</span></div>
-    <div class="projeto"><div class="tom"><span style="background:#A8324A;color:#FBF6EC">#A8324A</span><span style="background:#F5A3B2;color:#171411">#F5A3B2</span></div><b>Goiaba</b><span class="suave">Social e eventos. Sempre com texto junto, para não parecer erro</span></div>
+  <h3>Base neutra</h3>
+  <p>O cartão é quase branco e fica muito perto do fundo. Por isso, nos projetos ele leva uma borda de 1 px na cor da linha.</p>
+  <div class="rolagem"><table>
+    <thead><tr><th>Papel</th><th>Tema claro</th><th>Tema escuro</th><th>Token</th></tr></thead>
+    <tbody>
+      <tr><td>Fundo</td><td><code>#F5F4F0</code></td><td><code>#181817</code></td><td><code>--ct-fundo</code></td></tr>
+      <tr><td>Cartões</td><td><code>#FEFDFB</code></td><td><code>#232322</code></td><td><code>--ct-superficie</code></td></tr>
+      <tr><td>Texto</td><td><code>#1E1D1B</code></td><td><code>#EFEEEB</code></td><td><code>--ct-texto</code></td></tr>
+      <tr><td>Texto de apoio</td><td><code>#5F5C57</code></td><td><code>#B0ADA7</code></td><td><code>--ct-texto-suave</code></td></tr>
+      <tr><td>Linha</td><td><code>#E2E0DA</code></td><td><code>#393836</code></td><td><code>--ct-linha</code></td></tr>
+      <tr><td>Borda de campo</td><td><code>#85817A</code></td><td><code>#8B8882</code></td><td><code>--ct-borda-campo</code></td></tr>
+    </tbody>
+  </table></div>
+  <h3>Destaque de cada projeto</h3>
+  <div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))">
+    <figure class="projeto"><div class="tom"><div data-projeto="bitlang" style="color-scheme:light"><div class="cartao"><b>BitLang</b><span class="etiqueta">claro</span></div><span class="botao principal">Continuar</span></div><div data-projeto="bitlang" style="color-scheme:dark"><div class="cartao"><b>BitLang</b><span class="etiqueta">escuro</span></div><span class="botao principal">Continuar</span></div></div><figcaption><strong>BitLang: Caramelo.</strong> <code>#F2A71B</code> nos dois temas. Links e textos no claro em tostado.</figcaption></figure>
+    <figure class="projeto"><div class="tom"><div data-projeto="flaguinho" style="color-scheme:light"><div class="cartao"><b>Flaguinho</b><span class="etiqueta">claro</span></div><span class="botao principal">Criar flag</span></div><div data-projeto="flaguinho" style="color-scheme:dark"><div class="cartao"><b>Flaguinho</b><span class="etiqueta">escuro</span></div><span class="botao principal">Criar flag</span></div></div><figcaption><strong>Flaguinho: Mar.</strong> <code>#0F5C6E</code>, no escuro <code>#6FC3D4</code>.</figcaption></figure>
+    <figure class="projeto"><div class="tom"><div data-projeto="migles" style="color-scheme:light"><div class="cartao"><b>Migles</b><span class="etiqueta">claro</span></div><span class="botao principal">Confirmar presença</span></div><div data-projeto="migles" style="color-scheme:dark"><div class="cartao"><b>Migles</b><span class="etiqueta">escuro</span></div><span class="botao principal">Confirmar presença</span></div></div><figcaption><strong>Migles: Goiaba.</strong> <code>#A8324A</code>, no escuro <code>#F5A3B2</code>. Erro sempre com ícone e texto, porque a cor é parecida.</figcaption></figure>
+    <figure class="projeto"><div class="tom"><div data-projeto="chapadinhos" style="color-scheme:light"><div class="cartao"><b>Chapadinhos</b><span class="etiqueta">claro</span></div><span class="botao principal">Registrar atividade</span></div><div data-projeto="chapadinhos" style="color-scheme:dark"><div class="cartao"><b>Chapadinhos</b><span class="etiqueta">escuro</span></div><span class="botao principal">Registrar atividade</span></div></div><figcaption><strong>Chapadinhos: Telha.</strong> <code>#A84300</code>, no escuro <code>#FFB085</code>.</figcaption></figure>
+    <figure class="projeto"><div class="tom"><div data-projeto="desktchi" style="color-scheme:light"><div class="cartao"><b>Desktchi</b><span class="etiqueta">claro</span></div><span class="botao principal">Salvar ajustes</span></div><div data-projeto="desktchi" style="color-scheme:dark"><div class="cartao"><b>Desktchi</b><span class="etiqueta">escuro</span></div><span class="botao principal">Salvar ajustes</span></div></div><figcaption><strong>Desktchi: Anil.</strong> <code>#2F4699</code>, no escuro <code>#A9B8F2</code>. O pet mantém as cores dele.</figcaption></figure>
+    <figure class="projeto"><div class="tom"><div data-projeto="snake-battle" style="color-scheme:light"><div class="cartao"><b>Snake Battle</b><span class="etiqueta">claro</span></div><span class="botao principal">Começar partida</span></div><div data-projeto="snake-battle" style="color-scheme:dark"><div class="cartao"><b>Snake Battle</b><span class="etiqueta">escuro</span></div><span class="botao principal">Começar partida</span></div></div><figcaption><strong>Snake Battle: Ameixa.</strong> <code>#6B3A78</code>, no escuro <code>#D9AEE5</code>. O tabuleiro mantém as cores dele.</figcaption></figure>
   </div>
+  <h3>Como usar o destaque</h3>
+  <ul class="lista-regras">
+    <li>Use em pouca área: botão principal, item ativo, progresso, link e etiqueta. Fundo e cartão ficam neutros.</li>
+    <li>Para pintar uma área, use <code>--ct-destaque</code>. Para texto, ícone e contorno de foco, use <code>--ct-link</code>, que tem contraste nos dois temas.</li>
+    <li>O fundo da etiqueta usa <code>--ct-destaque-suave</code>.</li>
+    <li>O segundo botão da tela é o discreto, com borda. O secundário teria a mesma cor do principal.</li>
+  </ul>
   <h3>Para criar uma cor nova</h3>
   <ul class="lista-regras">
-    <li>Contraste de pelo menos 4,5:1 sobre nata e sobre creme.</li>
-    <li>Um par claro para o tema escuro, com a mesma exigência sobre grafite e grafite claro.</li>
-    <li>Diferença visível para o caramelo, o mar e as cores de erro e sucesso.</li>
+    <li>Contraste de pelo menos 4,5:1 sobre o fundo, o cartão e a etiqueta do tema claro.</li>
+    <li>Um par claro para o tema escuro, com a mesma exigência.</li>
+    <li>Diferença visível para as cores dos outros projetos e para as de erro e sucesso.</li>
   </ul>
-  <h3>Mudando o destaque</h3>
-<pre><code>/* no projeto, depois de importar tokens.css */
-:root, :root[data-tema="claro"] {
-  --ct-destaque: #2F4699;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-tema="claro"]) { --ct-destaque: #A9B8F2; }
-}
-:root[data-tema="escuro"] { --ct-destaque: #A9B8F2; }</code></pre>
+  <h3>No código</h3>
+  <p>Importe <a href="familia.css">familia.css</a> depois de tokens.css e marque o projeto no HTML. As cores acompanham o tema.</p>
+<pre><code>@import "./tokens.css";
+@import "./familia.css";
+
+&lt;html lang="pt-BR" data-projeto="flaguinho"&gt;</code></pre>
 </section>
 
 <section id="aplicacoes">
@@ -513,7 +536,7 @@ Um projeto [Caramelo Tech](https://caramelotech.com.br)</code></pre>
   <ol class="lista-regras">
     <li>Copie <a href="tokens.css">tokens.css</a> para o projeto e importe antes dos outros estilos.</li>
     <li>Carregue a IBM Plex Sans (400, 600, 700) e a IBM Plex Mono (400, 500).</li>
-    <li>Escolha a cor de destaque na seção <a href="#familia">Família de projetos</a>.</li>
+    <li>Se for um projeto da família, copie também <a href="familia.css">familia.css</a> e siga a seção <a href="#familia">Família de projetos</a>.</li>
     <li>Troque o favicon e o logo pelos arquivos abaixo.</li>
     <li>Confira os dois temas, o teclado e a tela de 375 px antes de publicar.</li>
   </ol>

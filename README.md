@@ -10,7 +10,7 @@ Aqui ficam o perfil da **Caramelo Tech** no GitHub, os arquivos que valem para t
 - `.github/PULL_REQUEST_TEMPLATE.md` - Template para pull requests
 - `.github/CODE_OF_CONDUCT.md` - Código de conduta da comunidade
 - `.github/CONTRIBUTING.md` - Guia de contribuição
-- `brand/` - Manual de marca (`index.html`), tokens do design system (`tokens.css`) e arquivos do logo (`logo/`) e do mascote (`mascote/`)
+- `brand/` - Manual de marca (`index.html`), tokens do design system (`tokens.css`), cores dos projetos (`familia.css`) e arquivos do logo (`logo/`) e do mascote (`mascote/`)
 
 ## Como funciona
 

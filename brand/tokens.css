@@ -1,5 +1,6 @@
 /* Caramelo Tech: tokens do design system, v0.2
-   Copie este arquivo para o projeto e troque apenas --ct-destaque. */
+   Copie este arquivo para o projeto, sem editar.
+   Projetos da família importam familia.css logo depois. */
 
 :root {
   color-scheme: light dark;
