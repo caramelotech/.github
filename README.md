@@ -1,8 +1,8 @@
 # Caramelo Tech .github
 
-Este é o repositório de configuração da organização **Caramelo Tech** no GitHub.
+Aqui ficam o perfil da **Caramelo Tech** no GitHub, os arquivos que valem para todos os repositórios e o manual da marca.
 
-## O que tem aqui?
+## O que tem aqui
 
 - `profile/README.md` - O README exibido na [página principal da organização](https://github.com/caramelotech)
 - `profile/en-US.md` - Versão em inglês do README de perfil
@@ -12,11 +12,8 @@ Este é o repositório de configuração da organização **Caramelo Tech** no G
 - `.github/CONTRIBUTING.md` - Guia de contribuição
 - `brand/` - Manual de marca (`index.html`), tokens do design system (`tokens.css`) e arquivos do logo (`logo/`) e do mascote (`mascote/`)
 
-## Sobre o repositório .github
+## Como funciona
 
-O repositório `.github` é um repositório especial do GitHub que permite configurar arquivos padrão para toda a organização, como:
+O GitHub usa os templates, o guia de contribuição e o código de conduta daqui em todo repositório da organização que não tem os seus. Se um projeto criar a própria versão, vale a dele. No caso das issues, uma pasta `ISSUE_TEMPLATE` no projeto substitui todos os templates daqui.
 
-- README de perfil da organização
-- Templates de issues e pull requests
-- Arquivos de saúde da comunidade (CODE_OF_CONDUCT, CONTRIBUTING, etc.)
-- Workflows reutilizáveis do GitHub Actions
+Por isso, uma mudança neste repositório aparece em vários projetos ao mesmo tempo.
