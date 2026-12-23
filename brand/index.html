@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de marca | Caramelo Tech</title>
+<meta name="description" content="Logo, cores, tipografia, voz e componentes da Caramelo Tech.">
+<link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="logo/favicon.ico">
+<link rel="apple-touch-icon" href="logo/png/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<script>
+  try { const t = localStorage.getItem("ct-tema"); if (t) document.documentElement.dataset.tema = t; } catch {}
+</script>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--ct-e8); }
+body { margin: 0; background: var(--ct-fundo); color: var(--ct-texto); font: 400 var(--ct-texto-m)/1.6 var(--ct-fonte); }
+h1, h2, h3, p, ul, ol, dl, dd, figure, pre { margin: 0; }
+h1, h2, h3 { line-height: 1.15; text-wrap: balance; }
+h1 { font-size: var(--ct-titulo-g); letter-spacing: -0.02em; }
+h2 { font-size: var(--ct-titulo-m); letter-spacing: -0.01em; }
+h3 { font-size: var(--ct-texto-g); line-height: 1.3; }
+p, li { max-width: 65ch; text-wrap: pretty; }
+a { color: var(--ct-link); text-underline-offset: 0.2em; }
+img { display: block; max-width: 100%; }
+code { font: 500 0.9em var(--ct-fonte-mono); }
+button { font: inherit; }
+:focus-visible { outline: 3px solid var(--ct-destaque); outline-offset: 3px; }
+.suave { color: var(--ct-texto-suave); }
+.pular { position: absolute; left: -999px; }
+.pular:focus { left: var(--ct-e4); top: var(--ct-e4); z-index: 2; background: var(--ct-fundo); padding: var(--ct-e3); }
+
+/* Estrutura */
+.pagina { display: grid; grid-template-columns: 232px minmax(0, 1fr); }
+.menu { position: sticky; top: 0; height: 100dvh; overflow-y: auto; padding: var(--ct-e6); border-right: 1px solid var(--ct-linha); display: flex; flex-direction: column; gap: var(--ct-e6); }
+.menu img { width: 184px; }
+.menu nav { display: flex; flex-direction: column; }
+.menu nav a { color: var(--ct-texto); text-decoration: none; padding: 7px 0; font-size: 0.9375rem; }
+.menu nav a:hover, .menu nav a[aria-current] { color: var(--ct-link); text-decoration: underline; }
+.menu button { margin-top: auto; }
+main > section { padding: var(--ct-e16) clamp(1.25rem, 5vw, 4.5rem); border-bottom: 1px solid var(--ct-linha); }
+main > section > * { max-width: 960px; }
+main > section > * + * { margin-top: var(--ct-e6); }
+main > section > h3 { margin-top: var(--ct-e12); }
+main > section > h3 + * { margin-top: var(--ct-e4); }
+.so-escuro { display: none; }
+:root[data-tema="escuro"] .so-claro { display: none; }
+:root[data-tema="escuro"] .so-escuro { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) .so-claro { display: none; }
+  :root:not([data-tema="claro"]) .so-escuro { display: block; }
+}
+
+/* Capa */
+main > .capa { background: var(--ct-mar); color: var(--ct-nata); padding-block: 0; border: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr); align-items: end; gap: var(--ct-e8); overflow: hidden; }
+.capa > div { padding-block: var(--ct-e16); align-self: center; }
+.capa > img { margin: var(--ct-e8) 0 -7%; width: 100%; max-width: 480px; justify-self: end; }
+.capa p { margin-top: var(--ct-e4); font-size: var(--ct-texto-g); line-height: 1.5; max-width: 34ch; }
+.capa .versao { font: 500 var(--ct-texto-p) var(--ct-fonte-mono); margin-top: var(--ct-e8); }
+
+/* Grades e amostras */
+.grade { display: grid; gap: var(--ct-e4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.palco { border-radius: var(--ct-raio-g); padding: var(--ct-e8); display: grid; place-items: center; min-height: 220px; }
+.palco img { max-height: 200px; }
+.nata { background: var(--ct-nata); color: var(--ct-cafe); box-shadow: inset 0 0 0 1px #DECFB8; }
+.escuro { background: var(--ct-grafite); color: var(--ct-nata); box-shadow: inset 0 0 0 1px #38322D; }
+.mar { background: var(--ct-mar); color: var(--ct-nata); }
+figcaption { margin-top: var(--ct-e2); font-size: var(--ct-texto-p); color: var(--ct-texto-suave); }
+figcaption strong { color: var(--ct-texto); }
+.lista-regras { padding-left: 1.2em; display: grid; gap: var(--ct-e2); }
+
+.respiro { padding: 23px; background: repeating-linear-gradient(45deg, #DECFB8 0 1px, transparent 1px 9px); outline: 1px dashed #8A7562; }
+.respiro img { background: var(--ct-nata); width: 420px; }
+.tamanhos { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--ct-e8); }
+.tamanhos figcaption { color: var(--ct-cafe); }
+
+/* Cores */
+.cores { display: grid; gap: var(--ct-e2); grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.cor { border: 0; border-radius: var(--ct-raio-m); padding: var(--ct-e4); min-height: 132px; text-align: left; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-end; grid-column: span 2; line-height: 1.4; }
+.cor.principal { grid-column: span 3; min-height: 196px; }
+.cor strong { font-size: 1.0625rem; }
+.cor code { font-size: 0.8125rem; font-weight: 400; }
+.cor.contorno { box-shadow: inset 0 0 0 1px #DECFB8; }
+.proporcao { display: flex; height: 72px; border-radius: var(--ct-raio-m); overflow: hidden; border: 1px solid var(--ct-linha); }
+.proporcao span { display: grid; place-items: center; font: 500 0.8125rem var(--ct-fonte-mono); }
+
+.rolagem { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9375rem; }
+th, td { text-align: left; padding: var(--ct-e3) var(--ct-e4) var(--ct-e3) 0; border-bottom: 1px solid var(--ct-linha); vertical-align: top; }
+th { font-weight: 600; }
+td code { white-space: nowrap; }
+.par { display: inline-block; padding: 4px 10px; border-radius: var(--ct-raio-p); font-weight: 600; white-space: nowrap; }
+.passa { color: var(--ct-sucesso); font-weight: 600; }
+.falha { color: var(--ct-erro); font-weight: 600; }
+
+/* Tipografia */
+.especime { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: var(--ct-e4) var(--ct-e6); align-items: baseline; }
+.especime dt { font: 400 0.8125rem/1.5 var(--ct-fonte-mono); color: var(--ct-texto-suave); }
+
+/* Voz */
+.voz { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--ct-e8); }
+.voz > * { padding: var(--ct-e3) 0; border-bottom: 1px solid var(--ct-linha); }
+.voz .cab { font-weight: 600; }
+.principios { display: grid; gap: var(--ct-e6); }
+.principios h3 { margin-bottom: var(--ct-e1); }
+
+/* Componentes */
+.botao { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 var(--ct-e4); border-radius: var(--ct-raio-m); border: 2px solid transparent; font-weight: 600; text-decoration: none; cursor: pointer; }
+.botao.principal { background: var(--ct-acao); color: var(--ct-sobre-acao); }
+.botao.principal:hover { background: #FFBC3D; }
+.botao.secundario { background: var(--ct-destaque); color: var(--ct-sobre-destaque); }
+.botao.secundario:hover { filter: brightness(1.12); }
+.botao.discreto { background: transparent; color: var(--ct-texto); border-color: var(--ct-borda-campo); }
+.botao.discreto:hover { background: var(--ct-superficie); }
+.botao:active { transform: translateY(1px); }
+.linha { display: flex; flex-wrap: wrap; gap: var(--ct-e3); align-items: center; }
+.cartao { background: var(--ct-superficie); border-radius: var(--ct-raio-g); padding: var(--ct-e6); }
+.cartao p { margin: var(--ct-e2) 0 var(--ct-e4); }
+.etiqueta { display: inline-block; font: 500 0.8125rem/1 var(--ct-fonte-mono); color: var(--ct-destaque); border: 1px solid currentColor; border-radius: var(--ct-raio-p); padding: 6px 8px; }
+.campo label { display: block; font-weight: 600; margin-bottom: var(--ct-e2); }
+.campo input { width: 100%; max-width: 360px; min-height: 44px; padding: 0 var(--ct-e3); font: inherit; color: var(--ct-texto); background: var(--ct-fundo); border: 1px solid var(--ct-borda-campo); border-radius: var(--ct-raio-m); }
+.campo input[aria-invalid] { border: 2px solid var(--ct-erro); }
+.campo .msg { margin-top: var(--ct-e2); font-size: var(--ct-texto-p); color: var(--ct-erro); }
+pre { background: var(--ct-grafite-claro); color: var(--ct-nata); border-radius: var(--ct-raio-m); padding: var(--ct-e4) var(--ct-e6); overflow-x: auto; font: 400 var(--ct-texto-p)/1.7 var(--ct-fonte-mono); }
+pre code { font: inherit; }
+
+/* Família */
+.projeto { border-radius: var(--ct-raio-g); padding: var(--ct-e6); background: var(--ct-superficie); }
+.projeto b { display: block; font-size: 1.0625rem; }
+.projeto .tom { height: 64px; border-radius: var(--ct-raio-m); margin-bottom: var(--ct-e4); display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; font: 400 0.8125rem var(--ct-fonte-mono); }
+.projeto .tom span { display: grid; place-items: center; }
+
+/* Aplicações */
+.navegador { border-radius: var(--ct-raio-g); overflow: hidden; background: var(--ct-nata); color: var(--ct-cafe); box-shadow: 0 0 0 1px #DECFB8; min-height: 100%; }
+.aba { background: #E6D8C0; padding: 8px 12px 0; }
+.aba span { display: inline-flex; gap: 8px; align-items: center; background: var(--ct-nata); padding: 8px 16px; border-radius: 8px 8px 0 0; font-size: 0.8125rem; }
+.aba img { width: 16px; height: 16px; }
+.topo { display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; font-size: var(--ct-texto-p); }
+.topo img { width: 180px; }
+.miolo { padding: 24px 20px 32px; }
+.miolo h3 { font-size: 1.75rem; line-height: 1.15; margin-bottom: 12px; }
+.miolo p { color: #6B5444; margin-bottom: 20px; }
+.miolo .botao { background: #F2A71B; color: #2B1A10; }
+.perfil { display: flex; gap: var(--ct-e4); align-items: center; }
+.caramelo { background: var(--ct-acao); }
+.perfil img { width: 96px; border-radius: var(--ct-raio-g); }
+.adesivo { filter: drop-shadow(0 6px 10px rgb(0 0 0 / .35)); transform: rotate(-5deg); }
+
+.aviso { position: fixed; right: var(--ct-e6); bottom: var(--ct-e6); background: var(--ct-grafite-claro); color: var(--ct-nata); padding: var(--ct-e3) var(--ct-e4); border-radius: var(--ct-raio-m); box-shadow: 0 0 0 1px #8A7562; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.aviso.visivel { opacity: 1; }
+
+@media (max-width: 860px) {
+  .pagina { display: block; }
+  .menu { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--ct-linha); gap: var(--ct-e4); }
+  .menu nav { flex-direction: row; flex-wrap: wrap; column-gap: var(--ct-e4); }
+  .menu nav a { padding: 10px 0; }
+  .menu button { margin: 0; align-self: flex-start; }
+  main > .capa { grid-template-columns: 1fr; gap: 0; }
+  .capa > div { padding-block: var(--ct-e12) 0; }
+  .capa > img { max-width: 320px; justify-self: center; }
+  .cor, .cor.principal { grid-column: span 3; min-height: 120px; }
+  .especime { grid-template-columns: 1fr; gap: var(--ct-e1); }
+  .especime dd { margin-bottom: var(--ct-e6); overflow-wrap: anywhere; }
+}
+@media (max-width: 560px) {
+  .voz { grid-template-columns: 1fr; }
+  .voz .cab { display: none; }
+  .voz .nao { padding-bottom: 0; border: 0; }
+  .voz .nao::before { content: "Evite: "; font-weight: 600; }
+  .voz .sim::before { content: "Prefira: "; font-weight: 600; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .aviso { transition: none; }
+}
+@media print {
+  .menu, .aviso { display: none; }
+  .pagina { display: block; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="pagina">
+<header class="menu">
+  <a href="#inicio"><img class="so-claro" src="logo/horizontal.svg" alt="Caramelo Tech"><img class="so-escuro" src="logo/horizontal-escuro.svg" alt="Caramelo Tech"></a>
+  <nav aria-label="Seções do manual">
+    <a href="#essencia">Essência</a>
+    <a href="#logo">Logo</a>
+    <a href="#cores">Cores</a>
+    <a href="#tipografia">Tipografia</a>
+    <a href="#ilustracao">Mascote e ícones</a>
+    <a href="#voz">Voz</a>
+    <a href="#componentes">Componentes</a>
+    <a href="#familia">Família de projetos</a>
+    <a href="#aplicacoes">Aplicações</a>
+    <a href="#usar">Como usar</a>
+  </nav>
+  <button class="botao discreto" id="tema" type="button">Trocar tema</button>
+</header>
+
+<main id="conteudo">
+<section class="capa" id="inicio">
+  <div>
+    <h1>Manual de marca da Caramelo Tech</h1>
+    <p>O que usar, onde usar e como manter a cara da comunidade em cada projeto.</p>
+    <p class="versao">v0.4, dezembro de 2026</p>
+  </div>
+  <img src="mascote/caramelo-contorno.svg" alt="Mascote: cachorro caramelo de headphone, com uma pata desenhada no fone">
+</section>
+
+<section id="essencia">
+  <h2>Essência</h2>
+  <p>A Caramelo Tech é uma comunidade open source que nasceu em Fortaleza. Aqui a gente aprende construindo projetos em conjunto, e cada contribuição fica pública, com o nome de quem fez.</p>
+  <p>O vira-lata caramelo é conhecido em qualquer rua do Brasil, se dá bem com todo mundo e aprende rápido. É ele que está no logo e no mascote.</p>
+  <h3>Descontraída na conversa, séria na entrega</h3>
+  <p>Este é o princípio que decide as dúvidas de design. O mascote, os textos e os detalhes podem brincar. A grade, o contraste, os componentes e a documentação não. Uma página 404 pode fazer piada. Um botão, nunca.</p>
+  <h3>No que acreditamos</h3>
+  <ul class="lista-regras">
+    <li><strong>Colaboração antes de competição.</strong> O crédito é de quem participou.</li>
+    <li><strong>Aprender fazendo.</strong> Projeto real ensina mais do que exemplo solto.</li>
+    <li><strong>Gente diferente, ideias diferentes.</strong> QA, design, back, front e quem está começando.</li>
+    <li><strong>Diversão faz parte.</strong> Ninguém fica onde não gosta de estar.</li>
+  </ul>
+</section>
+
+<section id="logo">
+  <h2>Logo</h2>
+  <p>O símbolo é o focinho do caramelo montado com as iniciais: um C, um T e um C espelhado. Os dois C também são os colchetes do código. O nome vem em IBM Plex Sans Bold, já convertido em curvas nos arquivos.</p>
+  <div class="grade">
+    <figure><div class="palco nata"><img src="logo/horizontal.svg" alt="Logo horizontal para fundo claro"></div><figcaption><strong>Horizontal, fundo claro.</strong> A versão padrão. O símbolo usa tostado, porque o caramelo some sobre nata.</figcaption></figure>
+    <figure><div class="palco escuro"><img src="logo/horizontal-escuro.svg" alt="Logo horizontal para fundo escuro"></div><figcaption><strong>Horizontal, fundo escuro.</strong> Símbolo caramelo sobre grafite, café ou mar.</figcaption></figure>
+    <figure><div class="palco nata"><img src="logo/empilhado.svg" alt="Logo empilhado"></div><figcaption><strong>Empilhado.</strong> Capas, slides e camisetas.</figcaption></figure>
+    <figure><div class="palco mar"><img src="logo/simbolo-escuro.svg" alt="Símbolo caramelo sobre mar"></div><figcaption><strong>Só o símbolo.</strong> Quando o nome já aparece por perto.</figcaption></figure>
+    <figure><div class="palco caramelo"><img src="logo/simbolo-mono-cafe.svg" alt="Símbolo em café sobre caramelo"></div><figcaption><strong>Uma cor, café.</strong> Fundo caramelo, carimbo e impressão simples.</figcaption></figure>
+    <figure><div class="palco escuro"><img src="logo/simbolo-mono-nata.svg" alt="Símbolo em nata"></div><figcaption><strong>Uma cor, nata.</strong> Fundo escuro quando só há uma cor disponível.</figcaption></figure>
+  </div>
+
+  <h3>Tamanho mínimo</h3>
+  <p>O símbolo funciona a partir de 24 px. Abaixo disso, use o favicon, que foi desenhado pixel a pixel.</p>
+  <div class="palco nata" style="min-height:0">
+    <div class="tamanhos">
+      <figure><img src="logo/simbolo.svg" width="96" height="96" alt=""><figcaption>96 px<br><code>simbolo.svg</code></figcaption></figure>
+      <figure><img src="logo/simbolo.svg" width="24" height="24" alt=""><figcaption>24 px, o mínimo<br><code>simbolo.svg</code></figcaption></figure>
+      <figure><img src="logo/favicon.svg" width="16" height="16" alt=""><figcaption>16 px<br><code>favicon.svg</code></figcaption></figure>
+    </div>
+  </div>
+  <p>O logo horizontal precisa de pelo menos 160 px de largura na tela.</p>
+
+  <h3>Área de respiro</h3>
+  <p>Deixe livre, em todos os lados, um terço da altura do símbolo. Nada de texto, borda ou outro logo nessa faixa.</p>
+  <div class="palco nata"><div class="respiro"><img src="logo/horizontal.svg" alt="Logo com a área de respiro marcada"></div></div>
+
+  <h3>O que não fazer</h3>
+  <ul class="lista-regras">
+    <li>Esticar, inclinar ou separar as peças do símbolo.</li>
+    <li>Trocar as cores fora das versões deste manual.</li>
+    <li>Usar o símbolo caramelo sobre nata, creme ou branco.</li>
+    <li>Aplicar sombra, brilho, degradê ou contorno.</li>
+    <li>Colocar direto sobre foto. Use o avatar, que já tem fundo.</li>
+    <li>Reescrever o nome em outra fonte, em maiúsculas ou em duas cores.</li>
+    <li>Usar o mascote no lugar do logo.</li>
+  </ul>
+</section>
+
+<section id="cores">
+  <h2>Cores</h2>
+  <p>O caramelo chama para a ação, o mar apoia, e café e nata cuidam da leitura. No tema escuro, o fundo é grafite: quase neutro, para o caramelo e o mar claro serem as únicas cores da tela. Clique em uma cor para copiar o código.</p>
+  <div class="cores">
+    <button class="cor principal" data-cor="#F2A71B" style="background:#F2A71B;color:#2B1A10"><strong>Caramelo</strong><code>#F2A71B</code><code>242, 167, 27</code></button>
+    <button class="cor principal" data-cor="#0F5C6E" style="background:#0F5C6E;color:#FBF6EC"><strong>Mar</strong><code>#0F5C6E</code><code>15, 92, 110</code></button>
+    <button class="cor" data-cor="#2B1A10" style="background:#2B1A10;color:#FBF6EC"><strong>Café</strong><code>#2B1A10</code></button>
+    <button class="cor" data-cor="#8F4E00" style="background:#8F4E00;color:#FBF6EC"><strong>Tostado</strong><code>#8F4E00</code></button>
+    <button class="cor contorno" data-cor="#FBF6EC" style="background:#FBF6EC;color:#2B1A10"><strong>Nata</strong><code>#FBF6EC</code></button>
+    <button class="cor" data-cor="#171411" style="box-shadow:inset 0 0 0 1px #38322D;background:#171411;color:#FBF6EC"><strong>Grafite</strong><code>#171411</code></button>
+    <button class="cor" data-cor="#6FC3D4" style="background:#6FC3D4;color:#171411"><strong>Mar claro</strong><code>#6FC3D4</code></button>
+    <button class="cor" data-cor="#F3E9D8" style="background:#F3E9D8;color:#2B1A10"><strong>Creme</strong><code>#F3E9D8</code></button>
+  </div>
+
+  <h3>Quanto de cada uma</h3>
+  <p>O caramelo funciona porque aparece pouco. Se a tela inteira for caramelo, nenhum botão se destaca.</p>
+  <div class="proporcao" role="img" aria-label="Proporção: 60% nata e creme, 25% café, 10% caramelo, 5% mar">
+    <span style="flex:60;background:#FBF6EC;color:#2B1A10">60%</span><span style="flex:25;background:#2B1A10;color:#FBF6EC">25%</span><span style="flex:10;background:#F2A71B;color:#2B1A10">10%</span><span style="flex:5;background:#0F5C6E;color:#FBF6EC">5%</span>
+  </div>
+
+  <h3>Papel de cada cor</h3>
+  <div class="rolagem"><table>
+    <thead><tr><th>Papel</th><th>Tema claro</th><th>Tema escuro</th><th>Token</th></tr></thead>
+    <tbody>
+      <tr><td>Fundo</td><td>Nata <code>#FBF6EC</code></td><td>Grafite <code>#171411</code></td><td><code>--ct-fundo</code></td></tr>
+      <tr><td>Cartões</td><td>Creme <code>#F3E9D8</code></td><td>Grafite claro <code>#221F1B</code></td><td><code>--ct-superficie</code></td></tr>
+      <tr><td>Texto</td><td>Café <code>#2B1A10</code></td><td>Nata suave <code>#F1EDE4</code></td><td><code>--ct-texto</code></td></tr>
+      <tr><td>Texto de apoio</td><td>Canela <code>#6B5444</code></td><td>Areia <code>#B8AD9F</code></td><td><code>--ct-texto-suave</code></td></tr>
+      <tr><td>Link</td><td>Tostado <code>#8F4E00</code></td><td>Caramelo <code>#F2A71B</code></td><td><code>--ct-link</code></td></tr>
+      <tr><td>Ação principal</td><td colspan="2">Caramelo <code>#F2A71B</code> com texto café</td><td><code>--ct-acao</code></td></tr>
+      <tr><td>Destaque</td><td>Mar <code>#0F5C6E</code></td><td>Mar claro <code>#6FC3D4</code></td><td><code>--ct-destaque</code></td></tr>
+      <tr><td>Erro</td><td><code>#B3261E</code></td><td><code>#FFB4A8</code></td><td><code>--ct-erro</code></td></tr>
+      <tr><td>Sucesso</td><td><code>#2E6B34</code></td><td><code>#8FD19A</code></td><td><code>--ct-sucesso</code></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Contraste</h3>
+  <p>Texto normal precisa de 4,5:1. Texto grande e ícones, de 3:1.</p>
+  <div class="rolagem"><table>
+    <thead><tr><th>Combinação</th><th>Contraste</th><th>Uso</th></tr></thead>
+    <tbody>
+      <tr><td><span class="par" style="background:#FBF6EC;color:#2B1A10">Café sobre nata</span></td><td>15,5:1</td><td class="passa">Qualquer texto</td></tr>
+      <tr><td><span class="par" style="background:#F2A71B;color:#2B1A10">Café sobre caramelo</span></td><td>8,2:1</td><td class="passa">Botões e faixas</td></tr>
+      <tr><td><span class="par" style="background:#0F5C6E;color:#FBF6EC">Nata sobre mar</span></td><td>7,0:1</td><td class="passa">Capas e botões</td></tr>
+      <tr><td><span class="par" style="background:#FBF6EC;color:#8F4E00">Tostado sobre nata</span></td><td>6,0:1</td><td class="passa">Links</td></tr>
+      <tr><td><span class="par" style="background:#0F5C6E;color:#F2A71B">Caramelo sobre mar</span></td><td>3,7:1</td><td>Só texto grande</td></tr>
+      <tr><td><span class="par" style="background:#171411;color:#0F5C6E">Mar sobre grafite</span></td><td>2,4:1</td><td class="falha">Não use. Troque por mar claro</td></tr>
+      <tr><td><span class="par" style="background:#FBF6EC;color:#F2A71B">Caramelo sobre nata</span></td><td>1,9:1</td><td class="falha">Não use. Troque por tostado</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="tipografia">
+  <h2>Tipografia</h2>
+  <p>Usamos a família IBM Plex, que é aberta e gratuita. A Sans cuida de títulos e textos. A Mono aparece onde há código, versão, comando ou etiqueta técnica.</p>
+  <dl class="especime">
+    <dt>Título grande<br>Bold, 36 a 56 px</dt><dd style="font-size:var(--ct-titulo-g);font-weight:700;line-height:1.1;letter-spacing:-.02em">Da primeira issue ao deploy</dd>
+    <dt>Título médio<br>Bold, 32 px</dt><dd style="font-size:var(--ct-titulo-m);font-weight:700;line-height:1.15">Projetos abertos para contribuir</dd>
+    <dt>Título pequeno<br>Bold, 24 px</dt><dd style="font-size:var(--ct-titulo-p);font-weight:700;line-height:1.25">Como rodar localmente</dd>
+    <dt>Destaque<br>Regular, 20 px</dt><dd style="font-size:var(--ct-texto-g);line-height:1.5">Escolha um projeto, leia o guia e abra seu primeiro pull request.</dd>
+    <dt>Texto<br>Regular, 16 px</dt><dd>A entrelinha do texto corrido é 1,6 e a linha não passa de 65 caracteres. Isso vale para sites, documentação e labs.</dd>
+    <dt>Legenda<br>Regular, 14 px</dt><dd style="font-size:var(--ct-texto-p)">Atualizado por quem revisou a última versão.</dd>
+    <dt>Código<br>Mono Medium, 14 px</dt><dd><code>npm run dev</code></dd>
+  </dl>
+  <h3>Regras</h3>
+  <ul class="lista-regras">
+    <li>Use três pesos: Regular para ler, SemiBold para destacar, Bold para títulos.</li>
+    <li>Escreva títulos como frases: só a primeira letra e os nomes próprios em maiúscula.</li>
+    <li>Alinhe textos à esquerda. Centralize apenas capas curtas.</li>
+    <li>Não use degradê, sombra ou contorno em texto.</li>
+    <li>Sem a Plex disponível, use a fonte do sistema. Em slides, use Arial.</li>
+  </ul>
+</section>
+
+<section id="ilustracao">
+  <h2>Mascote e ícones</h2>
+  <p>O logo identifica, o mascote conversa. O caramelo de headphone é a versão ilustrada do cachorro do logo. O fone é a hora de concentrar e fazer. Ele pode ganhar corpo, poses e acessórios, desde que continue sendo o mesmo cachorro.</p>
+  <div class="grade">
+    <figure><div class="palco nata"><img src="mascote/caramelo.svg" alt="Caramelo de headphone, com uma pata desenhada no fone"></div><figcaption><strong>Padrão.</strong> Fundos claros.</figcaption></figure>
+    <figure><div class="palco mar"><img src="mascote/caramelo-contorno.svg" alt="Caramelo com contorno nata"></div><figcaption><strong>Com contorno.</strong> Fundos escuros, fotos e adesivos.</figcaption></figure>
+  </div>
+  <ul class="lista-regras">
+    <li><strong>Sempre presentes:</strong> pelo caramelo, focinho e peito claros, orelha solta e o headphone.</li>
+    <li><strong>Estilo:</strong> formas chapadas, no máximo uma sombra por área, sem degradê e sem textura.</li>
+    <li><strong>Expressão:</strong> confiante e simpática. Ele acompanha quem está aprendendo e nunca debocha.</li>
+    <li><strong>Onde aparece:</strong> capas, páginas vazias, erro 404, eventos e adesivos. Não no meio de um formulário, nem como ícone pequeno.</li>
+  </ul>
+  <h3>Pixel art</h3>
+  <div class="grade">
+    <div class="palco nata"><img src="mascote/caramelo-pixel.svg" width="160" height="160" alt="Mascote em pixel art"></div>
+    <div><p>A versão em pixel ocupa uma grade de 16 por 16. Ela aparece em jogos, conquistas e telas de carregamento.</p><p style="margin-top:var(--ct-e4)">Amplie só em múltiplos de 16 (32, 48, 64) para os quadrados não borrarem.</p></div>
+  </div>
+  <h3>Ícones</h3>
+  <p>Use ícones de linha com 2 px de traço e pontas arredondadas, como os do <a href="https://lucide.dev">Lucide</a>. Escolha uma biblioteca por projeto. Emoji não substitui ícone. O uso dele está na seção <a href="#voz">Voz</a>.</p>
+</section>
+
+<section id="voz">
+  <h2>Voz</h2>
+  <p>Falamos como alguém do time que já passou por aquilo e está com tempo para explicar. O caramelo aparece para dar graça, em dose controlada.</p>
+  <div class="principios">
+    <div><h3>Próxima</h3><p>Diga "você" e "a gente". Convide quem está chegando, sem falar como grupo fechado de amigos.</p></div>
+    <div><h3>Clara</h3><p>Explique o termo técnico na primeira vez em que ele aparece. Quem está começando também lê.</p></div>
+    <div><h3>Direta</h3><p>Comece pelo que a pessoa precisa fazer. O contexto vem depois.</p></div>
+    <div><h3>Honesta</h3><p>Diga o que ainda não funciona e só prometa o que dá para mostrar. Projeto em construção não é vergonha.</p></div>
+  </div>
+  <h3>A dose de caramelo</h3>
+  <p>Matilha, patinha, farejar e biscoito são palavras nossas. Use no máximo uma por tela, e faça a frase seguinte dizer algo concreto. A ilustração do mascote não entra nessa conta.</p>
+  <div class="rolagem"><table>
+    <thead><tr><th>Dose</th><th>Onde</th><th>Como</th></tr></thead>
+    <tbody>
+      <tr><td>Solta</td><td>Redes sociais, eventos, adesivos e erro 404</td><td>O caramelo pode ser o assunto</td></tr>
+      <tr><td>Leve</td><td>Site, perfil do GitHub e abertura de README</td><td>Uma referência por tela</td></tr>
+      <tr><td>Nenhuma</td><td>Botões, formulários, mensagens de erro, instalação, segurança e código de conduta</td><td>Só a instrução</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Textos prontos</h3>
+  <p>Copie e adapte. Em projetos da família, troque o nome e o que ele faz.</p>
+  <div class="rolagem"><table>
+    <thead><tr><th>Uso</th><th>Texto</th></tr></thead>
+    <tbody>
+      <tr><td>Abertura do site</td><td><strong>Aqui se aprende tecnologia em matilha.</strong> Somos uma comunidade open source de Fortaleza. A gente constrói jogos, apps e materiais de estudo no GitHub, e você pode contribuir com qualquer um deles.</td></tr>
+      <tr><td>Argumento profissional</td><td><strong>Experiência que dá para mostrar.</strong> Seu pull request fica público no GitHub, com seu nome. Na próxima entrevista, você abre o link e explica o que fez.</td></tr>
+      <tr><td>Convite para contribuir</td><td><strong>Dê uma patinha.</strong> Corrija um texto, relate um bug ou sugira uma ideia. Corrigir uma vírgula também conta.</td></tr>
+      <tr><td>Perfil do GitHub</td><td>Comunidade open source de Fortaleza, aberta a quem quiser colaborar de qualquer lugar. Começando agora? Escolha um dos labs. Já programa? Escolha um projeto, rode na sua máquina e proponha uma melhoria.</td></tr>
+      <tr><td>Bio de rede social</td><td>Comunidade open source de Fortaleza 🐶 Projetos e labs para aprender fazendo. Escolha o seu no link.</td></tr>
+      <tr><td>Post de projeto</td><td>O Flaguinho liga e desliga uma feature sem redeploy. É feito em Go, tem SDK e o código está aberto. Quer mexer nele? O link do repositório está na bio.</td></tr>
+      <tr><td>Pull request</td><td>O que muda com este PR? Como a gente testa?</td></tr>
+      <tr><td>Erro 404</td><td><strong>Esta página fugiu de casa.</strong> O endereço não existe ou mudou.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Na prática</h3>
+  <div class="voz">
+    <div class="cab">Evite</div><div class="cab">Prefira</div>
+    <div class="nao">Um cantinho acolhedor onde amigos se juntam.</div><div class="sim">Somos uma comunidade open source de Fortaleza.</div>
+    <div class="nao">Junte-se a nós nessa jornada incrível! 🚀✨</div><div class="sim">Escolha um projeto e mande seu primeiro PR.</div>
+    <div class="nao">Fareje a vaga dos sonhos com a matilha.</div><div class="sim">Seu pull request fica público no GitHub, com seu nome.</div>
+    <div class="nao">É só rodar o comando, é muito simples.</div><div class="sim">Rode <code>npm install</code>. Se der erro de versão, veja se o Node é 20 ou maior.</div>
+    <div class="nao">Ocorreu um erro inesperado.</div><div class="sim">Não conseguimos salvar. Confira a conexão e tente de novo.</div>
+    <div class="nao">Solução robusta e inovadora de feature flags.</div><div class="sim">Ligue e desligue features sem refazer o deploy.</div>
+  </div>
+  <h3>Promessas</h3>
+  <p>Prometa só o que tem prova. "Consiga uma vaga com a gente" precisa do relato de quem conseguiu. "Todo PR recebe revisão" precisa de um prazo que a comunidade cumpra.</p>
+  <h3>Escrita</h3>
+  <ul class="lista-regras">
+    <li>O nome é <strong>Caramelo Tech</strong>, com as duas iniciais maiúsculas. Depois da primeira menção, "Caramelo" basta.</li>
+    <li>Prefira linguagem neutra sem trocar letras: "pessoa desenvolvedora", "quem contribui", "boas-vindas".</li>
+    <li>Botões começam com verbo: "Ver projetos", "Abrir issue".</li>
+    <li>Use emoji para marcar um caminho, um estado ou um agradecimento. Ele acompanha a palavra e nunca a substitui. Se todos os itens da página têm um, tire.</li>
+    <li>Em rede social, no máximo um emoji por postagem. Em botões, menus, mensagens de erro, segurança e código de conduta, nenhum.</li>
+  </ul>
+</section>
+
+<section id="componentes">
+  <h2>Componentes</h2>
+  <p>Estas são as peças básicas, prontas para os dois temas. Todas usam os tokens de <a href="tokens.css">tokens.css</a>.</p>
+  <h3>Botões</h3>
+  <div class="linha"><button class="botao principal" type="button">Quero contribuir</button><button class="botao secundario" type="button">Ver os labs</button><button class="botao discreto" type="button">Ler o guia</button></div>
+  <p>Use um botão caramelo por tela, na ação mais importante. A altura mínima é 44 px, para tocar bem no celular.</p>
+  <h3>Cartões e etiquetas</h3>
+  <div class="grade">
+    <div class="cartao"><h3>Migles</h3><p class="suave">Organize eventos com confirmação de presença e lista de espera.</p><span class="etiqueta">nestjs</span> <span class="etiqueta">prisma</span></div>
+    <div class="cartao"><h3>Snake Battle</h3><p class="suave">Duas cobrinhas, um mapa fechado e partida em tempo real.</p><span class="etiqueta">phaser</span> <span class="etiqueta">socket.io</span></div>
+  </div>
+  <p>O cartão se separa do fundo pela cor, sem borda e sem sombra. Use quando o conteúdo for um item, não para cada parágrafo.</p>
+  <h3>Campos</h3>
+  <div class="grade">
+    <div class="campo"><label for="c1">Usuário do GitHub</label><input id="c1" autocomplete="off" value="caramelotech"></div>
+    <div class="campo"><label for="c2">E-mail</label><input id="c2" autocomplete="off" value="caramelo@" aria-invalid="true" aria-describedby="c2m"><p class="msg" id="c2m">Falta o final do e-mail, como em nome@exemplo.com.</p></div>
+  </div>
+  <p>O erro sempre vem com texto. A cor sozinha não basta.</p>
+  <h3>Espaço e cantos</h3>
+  <p>Os espaços são múltiplos de 4 px: 4, 8, 12, 16, 24, 32, 48, 64 e 96. Itens do mesmo grupo ficam de 8 a 16 px um do outro. Entre seções, use 64 px ou mais.</p>
+  <p>Os cantos têm três medidas: 4 px em etiquetas, 8 px em botões e campos, 12 px em cartões.</p>
+  <h3>Foco e movimento</h3>
+  <p>Todo elemento clicável mostra um contorno de 3 px na cor de destaque quando recebe foco pelo teclado. Transições duram até 200 ms e somem para quem pede menos movimento no sistema.</p>
+</section>
+
+<section id="familia">
+  <h2>Família de projetos</h2>
+  <p>Cada projeto é parente da Caramelo Tech, não uma cópia. Neutros, fontes, espaços e componentes são os mesmos. Mudam a cor de destaque e o símbolo.</p>
+  <div class="rolagem"><table>
+    <thead><tr><th>Igual em todos</th><th>Próprio de cada projeto</th></tr></thead>
+    <tbody>
+      <tr><td>Café, nata, grafite e o botão caramelo</td><td>Uma cor de destaque</td></tr>
+      <tr><td>IBM Plex Sans e Mono</td><td>Um símbolo simples, que funcione em uma cor</td></tr>
+      <tr><td>Componentes, espaços e cantos</td><td>Nome e tom das ilustrações</td></tr>
+      <tr><td>Assinatura "um projeto Caramelo Tech" no rodapé e no README</td><td>Símbolo do projeto no fone do mascote, só em ilustrações</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Cores de destaque</h3>
+  <p>Escolha uma destas, já testadas nos dois temas. O mar é reservado para a Caramelo Tech, o site e os labs.</p>
+  <div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))">
+    <div class="projeto"><div class="tom"><span style="background:#2F4699;color:#FBF6EC">#2F4699</span><span style="background:#A9B8F2;color:#171411">#A9B8F2</span></div><b>Anil</b><span class="suave">Infraestrutura e ferramentas</span></div>
+    <div class="projeto"><div class="tom"><span style="background:#6B3A78;color:#FBF6EC">#6B3A78</span><span style="background:#D9AEE5;color:#171411">#D9AEE5</span></div><b>Ameixa</b><span class="suave">Jogos e experimentos</span></div>
+    <div class="projeto"><div class="tom"><span style="background:#A84300;color:#FBF6EC">#A84300</span><span style="background:#FFB085;color:#171411">#FFB085</span></div><b>Telha</b><span class="suave">Ensino e conteúdo</span></div>
+    <div class="projeto"><div class="tom"><span style="background:#A8324A;color:#FBF6EC">#A8324A</span><span style="background:#F5A3B2;color:#171411">#F5A3B2</span></div><b>Goiaba</b><span class="suave">Social e eventos. Sempre com texto junto, para não parecer erro</span></div>
+  </div>
+  <h3>Para criar uma cor nova</h3>
+  <ul class="lista-regras">
+    <li>Contraste de pelo menos 4,5:1 sobre nata e sobre creme.</li>
+    <li>Um par claro para o tema escuro, com a mesma exigência sobre grafite e grafite claro.</li>
+    <li>Diferença visível para o caramelo, o mar e as cores de erro e sucesso.</li>
+  </ul>
+  <h3>Mudando o destaque</h3>
+<pre><code>/* no projeto, depois de importar tokens.css */
+:root, :root[data-tema="claro"] {
+  --ct-destaque: #2F4699;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) { --ct-destaque: #A9B8F2; }
+}
+:root[data-tema="escuro"] { --ct-destaque: #A9B8F2; }</code></pre>
+</section>
+
+<section id="aplicacoes">
+  <h2>Aplicações</h2>
+  <div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">
+    <figure><div class="navegador"><div class="aba"><span><img src="logo/favicon.svg" alt="">Caramelo Tech</span></div><div class="topo"><img src="logo/horizontal.svg" alt="Caramelo Tech"><span>Projetos &nbsp; Labs</span></div><div class="miolo"><h3>Aqui se aprende tecnologia em matilha</h3><p>Somos uma comunidade open source de Fortaleza. A gente constrói jogos, apps e materiais de estudo no GitHub, e você pode contribuir com qualquer um deles.</p><span class="botao">Escolher um projeto</span></div></div></figure>
+    <figure><div class="palco escuro" style="height:100%;min-height:320px"><img class="adesivo" src="mascote/caramelo-contorno.svg" alt="Adesivo do mascote" style="max-height:260px"></div></figure>
+  </div>
+  <div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">
+    <div class="cartao perfil"><img src="logo/avatar.svg" alt="Avatar da Caramelo Tech"><div><h3>Avatar</h3><p style="margin-bottom:0" class="suave">GitHub, LinkedIn e Instagram usam o mesmo arquivo: <code>avatar-512.png</code>.</p></div></div>
+    <pre><code># Nome do projeto
+
+O que ele faz, em uma frase.
+
+## Como rodar
+## Como contribuir
+
+Um projeto [Caramelo Tech](https://caramelotech.com.br)</code></pre>
+  </div>
+  <h3>Redes sociais e slides</h3>
+  <ul class="lista-regras">
+    <li>Uma ideia por imagem, com título em Plex Sans Bold e fundo nata, grafite ou mar.</li>
+    <li>O símbolo fica em um canto. Se o mascote for a ilustração principal, deixe o logo pequeno e longe dele.</li>
+    <li>Em slides, o texto tem no mínimo 24 pt.</li>
+    <li>Escreva o texto alternativo de toda imagem publicada.</li>
+  </ul>
+</section>
+
+<section id="usar">
+  <h2>Como usar</h2>
+  <ol class="lista-regras">
+    <li>Copie <a href="tokens.css">tokens.css</a> para o projeto e importe antes dos outros estilos.</li>
+    <li>Carregue a IBM Plex Sans (400, 600, 700) e a IBM Plex Mono (400, 500).</li>
+    <li>Escolha a cor de destaque na seção <a href="#familia">Família de projetos</a>.</li>
+    <li>Troque o favicon e o logo pelos arquivos abaixo.</li>
+    <li>Confira os dois temas, o teclado e a tela de 375 px antes de publicar.</li>
+  </ol>
+  <h3>Arquivos</h3>
+  <div class="rolagem"><table>
+    <thead><tr><th>Uso</th><th>Vetor</th><th>Imagem</th></tr></thead>
+    <tbody>
+      <tr><td>Logo horizontal</td><td><a href="logo/horizontal.svg" download>claro</a>, <a href="logo/horizontal-escuro.svg" download>escuro</a>, <a href="logo/horizontal-mono-cafe.svg" download>café</a>, <a href="logo/horizontal-mono-nata.svg" download>nata</a></td><td><a href="logo/png/horizontal-1600.png" download>claro</a>, <a href="logo/png/horizontal-escuro-1600.png" download>escuro</a></td></tr>
+      <tr><td>Logo empilhado</td><td><a href="logo/empilhado.svg" download>claro</a>, <a href="logo/empilhado-escuro.svg" download>escuro</a>, <a href="logo/empilhado-mono-cafe.svg" download>café</a>, <a href="logo/empilhado-mono-nata.svg" download>nata</a></td><td></td></tr>
+      <tr><td>Símbolo</td><td><a href="logo/simbolo.svg" download>claro</a>, <a href="logo/simbolo-escuro.svg" download>escuro</a>, <a href="logo/simbolo-mono-cafe.svg" download>café</a>, <a href="logo/simbolo-mono-nata.svg" download>nata</a></td><td><a href="logo/png/simbolo-1024.png" download>claro</a>, <a href="logo/png/simbolo-escuro-1024.png" download>escuro</a></td></tr>
+      <tr><td>Avatar</td><td><a href="logo/avatar.svg" download>avatar</a></td><td><a href="logo/png/avatar-512.png" download>512 px</a></td></tr>
+      <tr><td>Favicon</td><td><a href="logo/favicon.svg" download>favicon</a></td><td><a href="logo/favicon.ico" download>ico</a>, <a href="logo/png/apple-touch-icon.png" download>Apple, 180 px</a></td></tr>
+      <tr><td>Mascote</td><td><a href="mascote/caramelo.svg" download>padrão</a>, <a href="mascote/caramelo-contorno.svg" download>contorno</a>, <a href="mascote/caramelo-pequeno.svg" download>pequeno</a>, <a href="mascote/caramelo-mono-cafe.svg" download>café</a>, <a href="mascote/caramelo-mono-nata.svg" download>nata</a>, <a href="mascote/caramelo-pixel.svg" download>pixel art</a></td><td><a href="mascote/png/caramelo-1024.png" download>padrão</a>, <a href="mascote/png/caramelo-contorno-1024.png" download>contorno</a></td></tr>
+    </tbody>
+  </table></div>
+  <h3>Dúvidas e mudanças</h3>
+  <p>Este manual muda junto com a comunidade. Para propor um ajuste ou pedir uma versão que falta, abra uma issue no repositório <a href="https://github.com/caramelotech/.github">caramelotech/.github</a>.</p>
+</section>
+</main>
+</div>
+<div class="aviso" id="aviso" role="status"></div>
+<script>
+const raiz = document.documentElement;
+const escuroNoSistema = matchMedia("(prefers-color-scheme: dark)");
+document.getElementById("tema").addEventListener("click", () => {
+  const escuro = raiz.dataset.tema ? raiz.dataset.tema === "escuro" : escuroNoSistema.matches;
+  raiz.dataset.tema = escuro ? "claro" : "escuro";
+  try { localStorage.setItem("ct-tema", raiz.dataset.tema); } catch {}
+});
+
+const aviso = document.getElementById("aviso");
+let tempo;
+document.querySelectorAll("[data-cor]").forEach((b) => b.addEventListener("click", async () => {
+  const cor = b.dataset.cor;
+  try { await navigator.clipboard.writeText(cor); aviso.textContent = `${cor} copiado`; }
+  catch { aviso.textContent = `Não deu para copiar. O código é ${cor}`; }
+  aviso.classList.add("visivel");
+  clearTimeout(tempo);
+  tempo = setTimeout(() => aviso.classList.remove("visivel"), 2000);
+}));
+
+const links = new Map([...document.querySelectorAll(".menu nav a")].map((a) => [a.hash.slice(1), a]));
+const observador = new IntersectionObserver((itens) => itens.forEach((i) => {
+  if (!i.isIntersecting) return;
+  links.forEach((a) => a.removeAttribute("aria-current"));
+  links.get(i.target.id)?.setAttribute("aria-current", "true");
+}), { rootMargin: "-20% 0px -70% 0px" });
+document.querySelectorAll("main > section").forEach((s) => observador.observe(s));
+</script>
+</body>
+</html>
