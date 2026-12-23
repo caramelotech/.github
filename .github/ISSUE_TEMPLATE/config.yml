@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Dúvida
+    url: https://github.com/orgs/caramelotech/discussions/new?category=q-a
+    about: Pergunte nas Discussions, onde a resposta fica para outras pessoas
+  - name: Problema de conduta
+    url: https://github.com/caramelotech/.github/blob/main/.github/CODE_OF_CONDUCT.md#como-relatar
+    about: Veja como relatar em particular. Não abra uma issue, porque ela é pública
