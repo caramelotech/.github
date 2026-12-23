@@ -17,7 +17,7 @@ _[Read this in English](en-US.md)_
 | [Flaguinho](https://github.com/caramelotech/flaguinho) | Liga e desliga features sem refazer o deploy | Go |
 | [BitLang](https://github.com/caramelotech/bitlang) | Ensina inglês em unidades curtas, com quiz e revisão | TypeScript |
 | [Snake Battle](https://github.com/caramelotech/snake-battle) | Coloca duas cobrinhas para disputar o mesmo mapa. 🚧 Em construção | TypeScript, Phaser |
-| [Migles](https://github.com/caramelotech/migles) | Organiza eventos com confirmação de presença e lista de espera. 🚧 Em construção | TypeScript, NestJS |
+| [Migles](https://github.com/caramelotech/migles) | Organiza eventos com confirmação de presença e lista de espera. 🚧 Em construção | TypeScript, Next.js |
 | [Chapadinhos](https://github.com/caramelotech/chapadinhos) | Cria desafios de atividade física entre amigos. 🚧 Em construção | TypeScript, Next.js |
 
 Os outros estão na [lista de repositórios](https://github.com/orgs/caramelotech/repositories).

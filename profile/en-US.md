@@ -19,7 +19,7 @@ Our name comes from the _vira-lata caramelo_, the caramel-colored mutt found on 
 | [Flaguinho](https://github.com/caramelotech/flaguinho) | Turns features on and off without a redeploy | Go |
 | [BitLang](https://github.com/caramelotech/bitlang) | Teaches English in short units, with quizzes and review | TypeScript |
 | [Snake Battle](https://github.com/caramelotech/snake-battle) | Puts two snakes on the same map to compete. 🚧 In progress | TypeScript, Phaser |
-| [Migles](https://github.com/caramelotech/migles) | Organizes events with RSVPs and a waitlist. 🚧 In progress | TypeScript, NestJS |
+| [Migles](https://github.com/caramelotech/migles) | Organizes events with RSVPs and a waitlist. 🚧 In progress | TypeScript, Next.js |
 | [Chapadinhos](https://github.com/caramelotech/chapadinhos) | Sets up fitness challenges between friends. 🚧 In progress | TypeScript, Next.js |
 
 You can find the others in the [repository list](https://github.com/orgs/caramelotech/repositories).
