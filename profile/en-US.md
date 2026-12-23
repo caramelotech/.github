@@ -1,56 +1,40 @@
-## Hi there 👋
+_[Leia em português](README.md)_
 
-Welcome to **Caramelo Tech** - a cozy corner of the internet where friends come together to **learn, build, and share knowledge** 💛
+# Caramelo Tech 🐶
 
-We’re more than just a tech group - we’re a **community of curious minds** who love creating things, helping each other grow, and having fun along the way 🚀
+**We learn tech as a pack.** We're an open source community from Fortaleza, Brazil, open to anyone who wants to collaborate from anywhere. We build games, apps and study materials, and you can contribute to any of them.
 
-### 🌍 Who we are
+Our name comes from the _vira-lata caramelo_, the caramel-colored mutt found on every street in Brazil.
 
-Most of us are based in **Fortaleza, Ceará (Brazil)**, but we’re open to anyone around the world who wants to collaborate 🌎✨
+## Where to start
 
-Whether you're a beginner or experienced, if you’re excited about building cool stuff - **you belong here!**
+- 🌱 **New to programming?** Pick one of the [labs](https://caramelotech.com.br/labs/). They are notes and exercises on web, Java, Python, AI, QA and other topics, written in Portuguese.
+- 💻 **Already code?** Pick a project below, run it on your machine and suggest an improvement.
+- 💬 **Want to talk first?** Start a topic in [Discussions](https://github.com/orgs/caramelotech/discussions).
 
-### 👩‍💻👨‍💻 What we do
+## Projects
 
-- 🤝 Exchange knowledge and experiences
-- 🛠️ Build projects together
-- 🌱 Learn new technologies
-- 💡 Experiment with ideas
-- 🧪 Contribute to open source
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Flaguinho](https://github.com/caramelotech/flaguinho) | Turns features on and off without a redeploy | Go |
+| [BitLang](https://github.com/caramelotech/bitlang) | Teaches English in short units, with quizzes and review | TypeScript |
+| [Snake Battle](https://github.com/caramelotech/snake-battle) | Puts two snakes on the same map to compete. 🚧 In progress | TypeScript, Phaser |
+| [Migles](https://github.com/caramelotech/migles) | Organizes events with RSVPs and a waitlist. 🚧 In progress | TypeScript, NestJS |
+| [Chapadinhos](https://github.com/caramelotech/chapadinhos) | Sets up fitness challenges between friends. 🚧 In progress | TypeScript, Next.js |
 
-Most of our projects are **open source**, so feel free to explore, learn, and contribute!
+You can find the others in the [repository list](https://github.com/orgs/caramelotech/repositories).
 
-| We’re a diverse mix of tech enthusiasts, including | Working across different technologies like |
-| -------------------------------------------------- | ------------------------------------------ |
-| 🧪 QA Engineers                                    | ⚡ JavaScript                              |
-| 🖥️ Backend Developers                              | ☕ Java                                    |
-| 🎨 Frontend Developers                             | 🧬 Clojure                                 |
-| 🔄 Fullstack Developers                            | 🐘 PHP                                     |
-| ✏️ Illustrators & Designers                        | ...and more!                               |
+## How to contribute
 
-#### 📂 Explore our projects
+Fix a sentence, report a bug, suggest an idea or send code. Fixing a comma counts too. The [contributing guide](https://github.com/caramelotech/.github/blob/main/.github/CONTRIBUTING.md), in Portuguese, covers the path from fork to pull request.
 
-Take a look at our repositories to see what we’re building 👀
-You might find something interesting to contribute to - or get inspired to start your own!
+Your pull request stays public on GitHub, under your name. In your next interview, you can open the link and explain what you did.
 
-### 🤝 How to contribute
+## What we believe in
 
-- ⭐ Star the repos you like
-- 🐛 Open issues
-- 🔧 Submit pull requests
-- 💬 Share ideas
+- Collaboration over competition
+- Learning by doing
+- Diversity of ideas and people
+- Having fun while coding
 
-No contribution is too small - **we grow together!**
-
-### 🚀 Join us!
-
-We believe in:
-
-- 🫶 Collaboration over competition
-- 📚 Learning by doing
-- 🧩 Diversity of ideas and people
-- 🐶 Having fun while coding
-
-If you're passionate about technology and community, come be part of **[Caramelo Tech](https://www.instagram.com/caramelo_tech)**!
-
-Let’s build something awesome together 🍮✨
+[Website](https://caramelotech.com.br) | [Instagram](https://www.instagram.com/caramelo_tech)
