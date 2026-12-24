@@ -102,6 +102,9 @@ td code { white-space: nowrap; }
 .especime { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: var(--ct-e4) var(--ct-e6); align-items: baseline; }
 .especime dt { font: 400 0.8125rem/1.5 var(--ct-fonte-mono); color: var(--ct-texto-suave); }
 
+/* História */
+.proposito { font-size: var(--ct-titulo-p); font-weight: 600; line-height: 1.3; max-width: 30ch; text-wrap: balance; }
+
 /* Voz */
 .voz { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--ct-e8); }
 .voz > * { padding: var(--ct-e3) 0; border-bottom: 1px solid var(--ct-linha); }
@@ -194,6 +197,7 @@ pre code { font: inherit; }
 <header class="menu">
   <a href="#inicio"><img class="so-claro" src="logo/horizontal.svg" alt="Caramelo Tech"><img class="so-escuro" src="logo/horizontal-escuro.svg" alt="Caramelo Tech"></a>
   <nav aria-label="Seções do manual">
+    <a href="#historia">Nossa história</a>
     <a href="#essencia">Essência</a>
     <a href="#logo">Logo</a>
     <a href="#cores">Cores</a>
@@ -213,24 +217,48 @@ pre code { font: inherit; }
   <div>
     <h1>Manual de marca da Caramelo Tech</h1>
     <p>O que usar, onde usar e como manter a cara da comunidade em cada projeto.</p>
-    <p class="versao">v0.5, dezembro de 2026</p>
+    <p class="versao">v0.6, dezembro de 2026</p>
   </div>
   <img src="mascote/caramelo-contorno.svg" alt="Mascote: cachorro caramelo de headphone, com uma pata desenhada no fone">
 </section>
 
-<section id="essencia">
-  <h2>Essência</h2>
-  <p>A Caramelo Tech é uma comunidade open source que nasceu em Fortaleza. Aqui a gente aprende construindo projetos em conjunto, e cada contribuição fica pública, com o nome de quem fez.</p>
-  <p>O vira-lata caramelo é conhecido em qualquer rua do Brasil, se dá bem com todo mundo e aprende rápido. É ele que está no logo e no mascote.</p>
-  <h3>Descontraída na conversa, séria na entrega</h3>
-  <p>Este é o princípio que decide as dúvidas de design. O mascote, os textos e os detalhes podem brincar. A grade, o contraste, os componentes e a documentação não. Uma página 404 pode fazer piada. Um botão, nunca.</p>
+<section id="historia">
+  <h2>Nossa história</h2>
+  <p class="proposito">Crescer em tecnologia construindo projetos de verdade, em conjunto.</p>
+  <p>Este é o propósito da Caramelo Tech, uma comunidade open source sem fins lucrativos.</p>
+  <h3>Por que a Caramelo existe</h3>
+  <p>A Caramelo Tech nasceu em Fortaleza da falta de um lugar para pôr a mão na massa. Eventos aproximam pessoas e abrem portas. Só que muitos param na introdução, e a maturidade técnica vem depois: quando você constrói, erra, recebe uma revisão e refaz.</p>
+  <p>Por isso a Caramelo funciona como um grande laboratório aberto. Aqui, pessoas experientes constroem ao lado de quem está começando. Elas explicam as decisões e orientam no caminho, dentro do próprio projeto. Para quem chega, é uma porta de entrada: prática para montar o portfólio e gente para apoiar o aprendizado.</p>
+  <p>O que fazemos fica público, com o nome de quem fez. E o que nos mantém aqui é o companheirismo: a rede que se forma entre pessoas que querem crescer juntas.</p>
+  <h3>O que fazemos</h3>
+  <p>Construímos projetos open source e materiais de estudo, em grupo e em público.</p>
+  <ul class="lista-regras">
+    <li><strong>Para quem está começando:</strong> prática em projeto real, portfólio e uma rede de apoio.</li>
+    <li><strong>Para quem tem experiência:</strong> espaço para construir, ensinar, liderar e testar ideias.</li>
+  </ul>
+  <h3>Aonde queremos chegar</h3>
+  <p>Queremos que projetos feitos aqui sejam usados por empresas pequenas, médias e, quem sabe, grandes. Também queremos promover maratonas de programação e encontros de mão na massa, com patrocínio.</p>
+  <p>A Caramelo não tem fins lucrativos. Patrocínio, quando vier, serve para realizar esses eventos e manter os projetos.</p>
   <h3>No que acreditamos</h3>
   <ul class="lista-regras">
-    <li><strong>Colaboração antes de competição.</strong> O crédito é de quem participou.</li>
     <li><strong>Aprender fazendo.</strong> Projeto real ensina mais do que exemplo solto.</li>
+    <li><strong>Profundidade.</strong> Todo mundo pode começar do básico, e a gente ajuda a ir além dele.</li>
+    <li><strong>Quem sabe compartilha.</strong> Ensinar também é um jeito de crescer.</li>
+    <li><strong>Colaboração antes de competição.</strong> O crédito é de quem participou.</li>
     <li><strong>Gente diferente, ideias diferentes.</strong> QA, design, back, front e quem está começando.</li>
     <li><strong>Diversão faz parte.</strong> Ninguém fica onde não gosta de estar.</li>
   </ul>
+  <h3>Em poucas palavras</h3>
+  <p>A Caramelo Tech é uma comunidade open source de Fortaleza, sem fins lucrativos. Aqui, pessoas experientes constroem projetos ao lado de quem está começando e orientam no caminho. Todo mundo ganha maturidade técnica, portfólio e uma rede de apoio.</p>
+</section>
+
+<section id="essencia">
+  <h2>Essência</h2>
+  <p>O propósito e os valores da comunidade estão em <a href="#historia">Nossa história</a>. Aqui fica o que eles mudam na marca.</p>
+  <h3>Por que um caramelo</h3>
+  <p>O vira-lata caramelo é conhecido em qualquer rua do Brasil, se dá bem com todo mundo e aprende rápido. É ele que está no logo e no mascote.</p>
+  <h3>Descontraída na conversa, séria na entrega</h3>
+  <p>Este é o princípio que decide as dúvidas de design. O mascote, os textos e os detalhes podem brincar. A grade, o contraste, os componentes e a documentação não. Uma página 404 pode fazer piada. Um botão, nunca.</p>
 </section>
 
 <section id="logo">
@@ -396,6 +424,7 @@ pre code { font: inherit; }
       <tr><td>Abertura do site</td><td><strong>Aqui se aprende tecnologia em matilha.</strong> Somos uma comunidade open source de Fortaleza. A gente constrói jogos, apps e materiais de estudo no GitHub, e você pode contribuir com qualquer um deles.</td></tr>
       <tr><td>Argumento profissional</td><td><strong>Experiência que dá para mostrar.</strong> Seu pull request fica público no GitHub, com seu nome. Na próxima entrevista, você abre o link e explica o que fez.</td></tr>
       <tr><td>Convite para contribuir</td><td><strong>Dê uma patinha.</strong> Corrija um texto, relate um bug ou sugira uma ideia. Corrigir uma vírgula também conta.</td></tr>
+      <tr><td>Apresentação</td><td>A Caramelo Tech é uma comunidade open source de Fortaleza, sem fins lucrativos. Aqui, pessoas experientes constroem projetos ao lado de quem está começando e orientam no caminho. Todo mundo ganha maturidade técnica, portfólio e uma rede de apoio.</td></tr>
       <tr><td>Perfil do GitHub</td><td>Comunidade open source de Fortaleza, aberta a quem quiser colaborar de qualquer lugar. Começando agora? Escolha um dos labs. Já programa? Escolha um projeto, rode na sua máquina e proponha uma melhoria.</td></tr>
       <tr><td>Bio de rede social</td><td>Comunidade open source de Fortaleza 🐶 Projetos e labs para aprender fazendo. Escolha o seu no link.</td></tr>
       <tr><td>Post de projeto</td><td>O Flaguinho liga e desliga uma feature sem redeploy. É feito em Go, tem SDK e o código está aberto. Quer mexer nele? O link do repositório está na bio.</td></tr>
