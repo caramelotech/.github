@@ -2,7 +2,9 @@ _[Leia em português](README.md)_
 
 # Caramelo Tech 🐶
 
-**We learn tech as a pack.** We're an open source community from Fortaleza, Brazil, open to anyone who wants to collaborate from anywhere. We build games, apps and study materials, and you can contribute to any of them.
+**We learn tech as a pack.** We're a nonprofit open source community from Fortaleza, Brazil, open to anyone who wants to collaborate from anywhere. We build games, apps and study materials, and you can contribute to any of them.
+
+Our purpose is **to grow in tech by building real projects, together**. Experienced people build alongside those who are just starting and guide them along the way. Everyone gains technical maturity, a portfolio and a support network.
 
 Our name comes from the _vira-lata caramelo_, the caramel-colored mutt found on every street in Brazil.
 
@@ -32,9 +34,11 @@ Your pull request stays public on GitHub, under your name. In your next intervie
 
 ## What we believe in
 
-- Collaboration over competition
-- Learning by doing
-- Diversity of ideas and people
-- Having fun while coding
+- **Learning by doing.** A real project teaches more than an isolated example.
+- **Depth.** Anyone can start with the basics, and we help you go beyond them.
+- **Those who know, share.** Teaching is also a way to grow.
+- **Collaboration over competition.** Credit goes to whoever took part.
+- **Different people, different ideas.** QA, design, back end, front end and beginners.
+- **Fun is part of it.** Nobody stays where they don't enjoy being.
 
 [Website](https://caramelotech.com.br) | [Instagram](https://www.instagram.com/caramelo_tech)

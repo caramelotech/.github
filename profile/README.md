@@ -2,7 +2,9 @@ _[Read this in English](en-US.md)_
 
 # Caramelo Tech 🐶
 
-**Aqui se aprende tecnologia em matilha.** Somos uma comunidade open source de Fortaleza, aberta a quem quiser colaborar de qualquer lugar. A gente constrói jogos, apps e materiais de estudo, e você pode contribuir com qualquer um deles.
+**Aqui se aprende tecnologia em matilha.** Somos uma comunidade open source de Fortaleza, sem fins lucrativos e aberta a quem quiser colaborar de qualquer lugar. A gente constrói jogos, apps e materiais de estudo, e você pode contribuir com qualquer um deles.
+
+Nosso propósito é **crescer em tecnologia construindo projetos de verdade, em conjunto**. Pessoas experientes constroem ao lado de quem está começando e orientam no caminho. Todo mundo ganha maturidade técnica, portfólio e uma rede de apoio.
 
 ## Por onde começar
 
@@ -30,9 +32,11 @@ Seu pull request fica público no GitHub, com seu nome. Na próxima entrevista, 
 
 ## No que acreditamos
 
-- Colaboração antes de competição
-- Aprender fazendo
-- Diversidade de ideias e pessoas
-- Diversão enquanto programa
+- **Aprender fazendo.** Projeto real ensina mais do que exemplo solto.
+- **Profundidade.** Todo mundo pode começar do básico, e a gente ajuda a ir além dele.
+- **Quem sabe compartilha.** Ensinar também é um jeito de crescer.
+- **Colaboração antes de competição.** O crédito é de quem participou.
+- **Gente diferente, ideias diferentes.** QA, design, back, front e quem está começando.
+- **Diversão faz parte.** Ninguém fica onde não gosta de estar.
 
 [Site](https://caramelotech.com.br) | [Instagram](https://www.instagram.com/caramelo_tech)
